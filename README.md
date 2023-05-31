@@ -1,0 +1,2 @@
+# Hello
+This is a repository　for my portfolio site. I'll incorporate as much code as I can into this project for the purpose of showcasing my skill as someone who is interested in becoming a Front-End Developer.
